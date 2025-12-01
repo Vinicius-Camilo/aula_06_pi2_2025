@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gerenciamento de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Gerenciamento de Alunos</h1>
+        
+        <!-- Formulário para adicionar/editar alunos -->
+        <div class="form-container">
+            <h2 id="form-title">Adicionar Novo Aluno</h2>
+            <form id="alunoForm">
+                <input type="hidden" id="alunoId" value="">
+                
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="idade">Idade:</label>
+                    <input type="number" id="idade" name="idade" min="1" max="120" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="curso">Curso:</label>
+                    <input type="text" id="curso" name="curso" required>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="submit" id="submitBtn">Adicionar Aluno</button>
+                    <button type="button" id="cancelBtn" class="cancel-btn" style="display: none;">Cancelar</button>
+                </div>
+            </form>
+        </div>
+        
+        <!-- Lista de alunos -->
+        <div class="alunos-container">
+            <h2>Lista de Alunos</h2>
+            <ul id="listaAlunos" class="alunos-list">
+                <!-- Os alunos serão carregados aqui dinamicamente -->
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
